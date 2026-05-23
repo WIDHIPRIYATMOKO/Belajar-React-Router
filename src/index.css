@@ -1,0 +1,8 @@
+body{
+  background-color: #16171d;
+  color: white;
+  margin: 0;
+  padding-left: 50px;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
